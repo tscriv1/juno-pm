@@ -11,5 +11,5 @@ _____
 ## What it demonstrates
 
 _The one flow this prototype proves._
-A single space to triage multiple product defects and signals, allowing the PM to prioritise items to be addressed with stakeholders and scenario plan for risks.
+A single space to triage multiple product defects and signals, from multiple sources including Jira and Slack, allowing the PM to prioritise items to be addressed with stakeholders and scenario plan for risks.
 _____
